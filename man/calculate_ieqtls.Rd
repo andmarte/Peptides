@@ -33,13 +33,14 @@ A tibble.
 }
 \description{
 Calculate your own Cell Specific eQTLs.
-}
-\details{
 \itemize{
 \item This service calculates the gene-variant association for any given pair of gene and variant, which may or may not be significant.
 \item This requires as input a GENCODE ID, GTEx variant ID, and tissue site detail ID.
-By default, the calculation is based on the latest GTEx release.
 }
+
+By default, the calculation is based on the latest GTEx release.
+
+\href{https://gtexportal.org/api/v2/redoc#tag/Dynamic-Association-Endpoints/operation/calculate_ieqtls_api_v2_association_dynieqtl_get}{GTEx Portal API documentation}.
 }
 \examples{
 \dontrun{
@@ -52,6 +53,8 @@ calculate_ieqtls(cellType = "Adipocytes",
 }
 \seealso{
 Other Dynamic Association Endpoints: 
-\code{\link{calculate_eqtls}()}
+\code{\link{calculate_expression_quantitative_trait_loci}()},
+\code{\link{calculate_isqtls}()},
+\code{\link{calculate_splicing_quantitative_trait_loci}()}
 }
 \concept{Dynamic Association Endpoints}

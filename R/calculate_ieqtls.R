@@ -1,10 +1,13 @@
 #' Calculate Ieqtls
 #'
-#'Calculate your own Cell Specific eQTLs.
+#' @description Calculate your own Cell Specific eQTLs.
 #'
-#'- This service calculates the gene-variant association for any given pair of gene and variant, which may or may not be significant.
-#'- This requires as input a GENCODE ID, GTEx variant ID, and tissue site detail ID.
-#'By default, the calculation is based on the latest GTEx release.
+#' - This service calculates the gene-variant association for any given pair of gene and variant, which may or may not be significant.
+#' - This requires as input a GENCODE ID, GTEx variant ID, and tissue site detail ID.
+#'
+#' By default, the calculation is based on the latest GTEx release.
+#'
+#' [GTEx Portal API documentation](https://gtexportal.org/api/v2/redoc#tag/Dynamic-Association-Endpoints/operation/calculate_ieqtls_api_v2_association_dynieqtl_get).
 #'
 #' @inheritParams gtexr_arguments
 #'
@@ -19,7 +22,7 @@
 #'                  tissueSiteDetailId = "Adipose_Subcutaneous",
 #'                  gencodeId = "ENSG00000203782.5",
 #'                  variantId = "chr1_1099341_T_C_b38")
-#'}
+#' }
 calculate_ieqtls <-
   function(cellType,
            tissueSiteDetailId,
