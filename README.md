@@ -1,20 +1,20 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-# gtexr <a href="https://docs.ropensci.org/gtexr/"><img src="man/figures/logo.png" align="right" height="138"/></a>
+# AniBooks
 
 <!-- badges: start -->
 
-[![pkgcheck](https://github.com/ropensci/gtexr/actions/workflows/pkgcheck.yaml/badge.svg)](https://github.com/ropensci/gtexr/actions/workflows/pkgcheck.yaml)
+[![pkgcheck](https://github.com/ropensci/AniBooks/actions/workflows/pkgcheck.yaml/badge.svg)](https://github.com/ropensci/AniBooks/actions/workflows/pkgcheck.yaml)
 [![Codecov test
-coverage](https://codecov.io/gh/ropensci/gtexr/branch/main/graph/badge.svg)](https://app.codecov.io/gh/ropensci/gtexr?branch=main)
-[![R-CMD-check](https://github.com/ropensci/gtexr/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/ropensci/gtexr/actions/workflows/R-CMD-check.yaml)
+coverage](https://codecov.io/gh/ropensci/AniBooks/branch/main/graph/badge.svg)](https://app.codecov.io/gh/ropensci/AniBooks?branch=main)
+[![R-CMD-check](https://github.com/ropensci/AniBooks/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/ropensci/AniBooks/actions/workflows/R-CMD-check.yaml)
 [![Deploy to
-shinyapps.io](https://github.com/ropensci/gtexr/actions/workflows/shinyapps-deploy.yaml/badge.svg)](https://github.com/ropensci/gtexr/actions/workflows/shinyapps-deploy.yaml)
+shinyapps.io](https://github.com/ropensci/AniBooks/actions/workflows/shinyapps-deploy.yaml/badge.svg)](https://github.com/ropensci/AniBooks/actions/workflows/shinyapps-deploy.yaml)
 [![CRAN
-status](https://www.r-pkg.org/badges/version/gtexr)](https://CRAN.R-project.org/package=gtexr)
+status](https://www.r-pkg.org/badges/version/AniBooks)](https://CRAN.R-project.org/package=AniBooks)
 [![CRAN
-downloads](https://cranlogs.r-pkg.org/badges/gtexr)](https://CRAN.R-project.org/package=gtexr)
+downloads](https://cranlogs.r-pkg.org/badges/AniBooks)](https://CRAN.R-project.org/package=AniBooks)
 [![Repo
 Status](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
 [![Status at rOpenSci Software Peer
@@ -22,7 +22,7 @@ Review](https://badges.ropensci.org/684_status.svg)](https://github.com/ropensci
 
 <!-- badges: end -->
 
-The goal of gtexr is to provide a convenient R interface to the [GTEx
+The goal of AniBooks is to provide a convenient R interface to the [GTEx
 Portal API
 V2](https://gtexportal.org/api/v2/redoc#tag/GTEx-Portal-API-Info).
 
@@ -38,28 +38,28 @@ API](https://gtexportal.org/api/v2/redoc#tag/GTEx-Portal-API-Info),
 enabling programmatic access to human gene expression data.
 
 New to R but want to explore the available data? Try out the interactive
-no-code ⭐[shiny app](https://7hocgq-rmgpanw.shinyapps.io/gtexr/)⭐.
+no-code ⭐[shiny app](https://7hocgq-rmgpanw.shinyapps.io/AniBooks/)⭐.
 
 ## Installation
 
 You can install this package from CRAN:
 
 ``` r
-install.packages("gtexr")
+install.packages("AniBooks")
 ```
 
-Or you can install the development version of gtexr from either
-[GitHub](https://github.com/ropensci/gtexr) with:
+Or you can install the development version of AniBooks from either
+[GitHub](https://github.com/ropensci/AniBooks) with:
 
 ``` r
 # install.packages("pak")
-pak::pak("ropensci/gtexr") # source - GitHub
+pak::pak("ropensci/AniBooks") # source - GitHub
 ```
 
 … or [R Universe](https://ropensci.r-universe.dev/builds) with:
 
 ``` r
-install.packages("gtexr", repos = "https://ropensci.r-universe.dev")
+install.packages("AniBooks", repos = "https://ropensci.r-universe.dev")
 ```
 
 ## Available functionality
@@ -87,7 +87,7 @@ install.packages("gtexr", repos = "https://ropensci.r-universe.dev")
 Get general information about the GTEx service:
 
 ``` r
-library(gtexr)
+library(AniBooks)
 get_service_info() |>
   tibble::glimpse()
 #> Rows: 1
@@ -112,8 +112,8 @@ get_eqtl_genes("Whole_Blood")
 #> ℹ To retrieve all available items, increase `itemsPerPage`, ensuring you reuse
 #>   your original query parameters e.g.
 #>   `get_eqtl_genes(<your_existing_parameters>, itemsPerPage = 100000)`
-#> ℹ Alternatively, adjust global "gtexr.itemsPerPage" setting e.g.
-#>   `options(list(gtexr.itemsPerPage = 100000))`
+#> ℹ Alternatively, adjust global "AniBooks.itemsPerPage" setting e.g.
+#>   `options(list(AniBooks.itemsPerPage = 100000))`
 #> 
 #> ── Paging info ─────────────────────────────────────────────────────────────────
 #> • numberOfPages = 50
@@ -169,13 +169,13 @@ get_significant_single_tissue_eqtls(gencodeId = c(
 #> #   ontologyId <chr>, chromosome <chr>, gencodeId <chr>, nes <dbl>
 ```
 
-## Citing gtexr
+## Citing AniBooks
 
-If you find gtexr useful, please consider citing both GTEx and gtexr.
+If you find AniBooks useful, please consider citing both GTEx and AniBooks.
 Citation details are available
-[here](https://docs.ropensci.org/gtexr/authors.html#citation).
+[here](https://docs.ropensci.org/AniBooks/authors.html#citation).
 
-Example publications citing gtexr include:
+Example publications citing AniBooks include:
 
 - [Schwartz R, Warwick AN, et al. Genetic Distinctions Between Reticular
   Pseudodrusen and Drusen: A Genome-Wide Association Study. Am J
@@ -186,9 +186,9 @@ Example publications citing gtexr include:
 ## Community guidelines
 
 Feedback, bug reports, and feature requests are welcome; file issues or
-seek support [here](https://github.com/ropensci/gtexr/issues). If you
+seek support [here](https://github.com/ropensci/AniBooks/issues). If you
 would like to contribute to the package, please see our [contributing
-guidelines](https://docs.ropensci.org/gtexr/CONTRIBUTING.html).
+guidelines](https://docs.ropensci.org/AniBooks/CONTRIBUTING.html).
 
 Please note that this package is released with a [Contributor Code of
 Conduct](https://ropensci.org/code-of-conduct/). By contributing to this
