@@ -92,4 +92,8 @@ download(
 )
 }
 }
+\seealso{
+Other Biobank Data Endpoints: 
+\code{\link{get_sample_biobank_data}()}
+}
 \concept{Biobank Data Endpoints}
