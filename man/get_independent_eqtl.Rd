@@ -33,13 +33,14 @@ A tibble.
 }
 \description{
 Retrieve Independent eQTL Data
+\itemize{
+\item Finds and returns Independent eQTL Data data for the provided list of genes
+\item By default, this endpoint fetches data from the latest GTEx version
+}
 
-Finds and returns Independent eQTL Data data for the provided list of genes
-By default, this endpoint fetches data from the latest GTEx version
 The retrieved data is split into pages with items_per_page entries per page
 
-\link[=GTEx portal API
-documentation]{GTEx portal API documentation} (https://gtexportal.org/api/v2/redoc#tag/Static-Association-Endpoints/operation/get_independent_eqtl_api_v2_association_independentEqtl_get)
+\href{https://gtexportal.org/api/v2/redoc#tag/Static-Association-Endpoints/operation/get_independent_eqtl_api_v2_association_independentEqtl_get}{GTEx portal API documentation}
 }
 \examples{
 \dontrun{
@@ -59,7 +60,10 @@ Other Static Association Endpoints:
 \code{\link{get_eqtl_genes}()},
 \code{\link{get_fine_mapping}()},
 \code{\link{get_multi_tissue_eqtls}()},
+\code{\link{get_significant_single_tissue_Ieqtls}()},
+\code{\link{get_significant_single_tissue_eqtls_by_location}()},
 \code{\link{get_significant_single_tissue_eqtls}()},
+\code{\link{get_significant_single_tissue_sqtls}()},
 \code{\link{get_sqtl_genes}()}
 }
 \concept{Static Association Endpoints}
